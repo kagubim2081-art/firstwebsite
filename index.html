@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthy Gym — Strength, Conditioning &amp; Holistic Wellness</title>
+  <meta name="description" content="Healthy Gym is a modern strength, conditioning, and recovery club built to help you train strong, move pain-free, and live healthier every day." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Healthy Gym Home">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-hg-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#D4FF4D"/>
+              <stop offset="100%" stop-color="#7EE83F"/>
+            </linearGradient>
+            <linearGradient id="nav-hg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1A241E"/>
+              <stop offset="100%" stop-color="#0B0F0D"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#nav-hg-bg)" stroke="#2A3A31" stroke-width="2"/>
+          <rect x="13" y="16" width="8" height="32" rx="3" fill="#F4F6F3"/>
+          <rect x="43" y="16" width="8" height="32" rx="3" fill="#F4F6F3"/>
+          <rect x="8.5" y="22" width="3.5" height="20" rx="1.75" fill="url(#nav-hg-accent)"/>
+          <rect x="52" y="22" width="3.5" height="20" rx="1.75" fill="url(#nav-hg-accent)"/>
+          <path d="M21 32 L26.5 32 L29.5 23.5 L34.5 40.5 L37.5 32 L43 32" fill="none" stroke="url(#nav-hg-accent)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong>Healthy</strong><span>Gym</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#programs">Programs</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#calculator">Health Tools</a>
+        <a href="#trainers">Coaches</a>
+        <a href="#pricing">Memberships</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#join" class="btn btn-primary btn-sm">Free 7-Day Pass</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#programs">Programs</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#calculator">Health Tools</a>
+      <a href="#trainers">Coaches</a>
+      <a href="#pricing">Memberships</a>
+      <a href="#faq">FAQ</a>
+      <a href="#join" class="btn btn-primary">Claim Free 7-Day Pass</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open Daily · 5:00 AM – 11:00 PM
+          </div>
+          <h1>Train Strong.<br />Live <span class="text-accent">Healthy.</span></h1>
+          <p class="hero-lead">
+            A modern athletic club combining evidence-based strength training, energizing metabolic classes, and guided mobility &amp; recovery—under one roof.
+          </p>
+          <div class="hero-cta">
+            <a href="#join" class="btn btn-primary btn-lg">Start 7-Day Free Trial</a>
+            <a href="#programs" class="btn btn-outline btn-lg">Explore Programs</a>
+          </div>
+          <div class="hero-metrics" role="list" aria-label="Gym highlights">
+            <div class="metric" role="listitem">
+              <strong>18,000</strong>
+              <span>Sq. Ft. Training Floor</span>
+            </div>
+            <div class="metric" role="listitem">
+              <strong>45+</strong>
+              <span>Weekly Coach-Led Classes</span>
+            </div>
+            <div class="metric" role="listitem">
+              <strong>4.9 ★</strong>
+              <span>Member Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="assets/hero-gym.jpg" alt="Healthy Gym strength training floor with matte black racks, kettlebells, and natural greenery" loading="eager" />
+            <div class="floating-badge">
+              <div class="badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+              <div>
+                <strong>InBody 3D Scan Included</strong>
+                <span>Free baseline health &amp; muscle assessment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Promise Strip -->
+    <section class="value-strip" aria-label="Core facilities">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <span class="strip-check" aria-hidden="true">✓</span>
+          Competition-Grade Racks &amp; Plates
+        </div>
+        <div class="strip-item">
+          <span class="strip-check" aria-hidden="true">✓</span>
+          Infrared Sauna &amp; Cold Plunge Suite
+        </div>
+        <div class="strip-item">
+          <span class="strip-check" aria-hidden="true">✓</span>
+          Fresh Protein &amp; Smoothie Bar
+        </div>
+        <div class="strip-item">
+          <span class="strip-check" aria-hidden="true">✓</span>
+          No Long-Term Lock-In Contracts
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Training Pillars</span>
+            <h2>Built for longevity, strength, and real results</h2>
+          </div>
+          <p class="section-sub">Whether you are stepping into a gym for the first time or chasing a new personal record, every zone is engineered to support steady, sustainable progress.</p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card">
+            <div class="program-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/>
+              </svg>
+            </div>
+            <h3>Strength &amp; Hypertrophy</h3>
+            <p>14 calibrated power racks, Olympic lifting platforms, dumbbells up to 60 kg, and progressive plate-loaded machines.</p>
+            <ul class="tag-list">
+              <li>Barbell Club</li>
+              <li>Lean Muscle</li>
+              <li>Form Coaching</li>
+            </ul>
+          </article>
+
+          <article class="program-card">
+            <div class="program-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3>Metabolic HIIT &amp; Turf</h3>
+            <p>40-meter indoor sprint turf, weighted sleds, SkiErgs, Concept2 rowers, and heart-rate guided conditioning sessions.</p>
+            <ul class="tag-list">
+              <li>Fat Burn</li>
+              <li>Endurance</li>
+              <li>45-Min Express</li>
+            </ul>
+          </article>
+
+          <article class="program-card">
+            <div class="program-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 3"/>
+              </svg>
+            </div>
+            <h3>Mobility &amp; Recovery</h3>
+            <p>Guided athletic yoga, breathwork, percussive therapy stations, infrared sauna, and guided cold-plunge contrast therapy.</p>
+            <ul class="tag-list">
+              <li>Joint Health</li>
+              <li>Sauna &amp; Plunge</li>
+              <li>Stress Reset</li>
+            </ul>
+          </article>
+
+          <article class="program-card">
+            <div class="program-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>1-on-1 Personal Coaching</h3>
+            <p>Custom training blocks, nutrition macro targets, and bi-weekly body composition check-ins tailored to your schedule.</p>
+            <ul class="tag-list">
+              <li>Custom Plan</li>
+              <li>Nutrition Guide</li>
+              <li>Accountability</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Feature Highlight Split -->
+        <div class="feature-split">
+          <div class="feature-media">
+            <img src="assets/studio-training.jpg" alt="Coaches leading functional mobility and kettlebell training in the Healthy Gym studio" loading="lazy" />
+          </div>
+          <div class="feature-content">
+            <span class="section-tag">The Healthy Gym Method</span>
+            <h3>Health isn’t punishment—it’s your daily edge.</h3>
+            <p>We replace overcrowded rooms and guesswork with clean air, purposeful coaching, and balanced programming that leaves you stronger and more energized after every session.</p>
+            <div class="checklist">
+              <div><strong>Small-Group Cap:</strong> Max 14 members per studio class for real form feedback.</div>
+              <div><strong>Hospital-Grade Cleanliness:</strong> HEPA filtration and hourly equipment sanitization.</div>
+              <div><strong>Fuel &amp; Hydration Bar:</strong> Whole-food smoothies, electrolytes, and organic coffee.</div>
+            </div>
+            <a href="#join" class="btn btn-primary">Book a Guided Club Tour</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Weekly Schedule -->
+    <section class="section section-alt" id="schedule">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Weekly Timetable</span>
+            <h2>Reserve your spot in seconds</h2>
+          </div>
+          <p class="section-sub">Filter by day and training style. All studio classes are included in All-Access and Performance Pro memberships.</p>
+        </div>
+
+        <div class="schedule-controls">
+          <div class="day-tabs" role="tablist" aria-label="Select day of week" id="dayTabs">
+            <button type="button" class="day-tab active" data-day="Mon" role="tab" aria-selected="true">Mon</button>
+            <button type="button" class="day-tab" data-day="Tue" role="tab" aria-selected="false">Tue</button>
+            <button type="button" class="day-tab" data-day="Wed" role="tab" aria-selected="false">Wed</button>
+            <button type="button" class="day-tab" data-day="Thu" role="tab" aria-selected="false">Thu</button>
+            <button type="button" class="day-tab" data-day="Fri" role="tab" aria-selected="false">Fri</button>
+            <button type="button" class="day-tab" data-day="Sat" role="tab" aria-selected="false">Sat</button>
+            <button type="button" class="day-tab" data-day="Sun" role="tab" aria-selected="false">Sun</button>
+          </div>
+
+          <div class="category-filters" role="group" aria-label="Filter by class category" id="categoryFilters">
+            <button type="button" class="filter-pill active" data-cat="All">All Classes</button>
+            <button type="button" class="filter-pill" data-cat="Strength">Strength</button>
+            <button type="button" class="filter-pill" data-cat="Conditioning">Conditioning</button>
+            <button type="button" class="filter-pill" data-cat="Recovery">Recovery</button>
+          </div>
+        </div>
+
+        <div class="schedule-list" id="scheduleList" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fitness & Nutrition Calculator -->
+    <section class="section" id="calculator">
+      <div class="container calc-layout">
+        <div class="calc-intro">
+          <span class="section-tag">Smart Health Tools</span>
+          <h2>BMI, Daily Calories &amp; Protein Calculator</h2>
+          <p>Dial in your training nutrition. Enter your stats to estimate your Body Mass Index, daily calorie target, and optimal protein intake for your current goal.</p>
+          <div class="calc-tips">
+            <div class="tip-box">
+              <strong>Why Protein Matters</strong>
+              <span>Adequate daily protein supports lean muscle repair, satiety, and healthy metabolic rate.</span>
+            </div>
+            <div class="tip-box">
+              <strong>Want an Exact Scan?</strong>
+              <span>Every new Healthy Gym member receives a complimentary InBody composition scan on day one.</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="calc-card" id="healthCalcForm" novalidate>
+          <div class="calc-header">
+            <h3>Your Metrics</h3>
+            <div class="unit-switch" role="group" aria-label="Unit system">
+              <button type="button" class="unit-btn active" data-unit="metric">Metric (kg/cm)</button>
+              <button type="button" class="unit-btn" data-unit="imperial">Imperial (lb/in)</button>
+            </div>
+          </div>
+
+          <div class="calc-fields">
+            <label class="field">
+              <span>Age (years)</span>
+              <input type="number" id="calcAge" min="14" max="90" value="28" required />
+            </label>
+            <label class="field">
+              <span>Sex (for BMR formula)</span>
+              <select id="calcSex">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </label>
+            <label class="field">
+              <span id="heightLabel">Height (cm)</span>
+              <input type="number" id="calcHeight" min="100" max="240" value="175" step="0.5" required />
+            </label>
+            <label class="field">
+              <span id="weightLabel">Weight (kg)</span>
+              <input type="number" id="calcWeight" min="35" max="250" value="74" step="0.5" required />
+            </label>
+            <label class="field">
+              <span>Weekly Activity</span>
+              <select id="calcActivity">
+                <option value="1.2">Sedentary (desk job)</option>
+                <option value="1.375">Light (1–2 workouts/wk)</option>
+                <option value="1.55" selected>Moderate (3–4 workouts/wk)</option>
+                <option value="1.725">Active (5–6 workouts/wk)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Primary Goal</span>
+              <select id="calcGoal">
+                <option value="loss">Lean Fat Loss (-400 kcal)</option>
+                <option value="maintain" selected>Maintenance &amp; Fitness</option>
+                <option value="gain">Clean Muscle Gain (+300 kcal)</option>
+              </select>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Calculate My Targets</button>
+
+          <div class="calc-results" id="calcResults" aria-live="polite">
+            <div class="result-box">
+              <span class="result-label">BMI Score</span>
+              <strong class="result-value" id="resBmi">24.2</strong>
+              <small class="result-note" id="resBmiCat">Healthy Range</small>
+            </div>
+            <div class="result-box">
+              <span class="result-label">Daily Calories</span>
+              <strong class="result-value" id="resCalories">2,650</strong>
+              <small class="result-note">kcal / day</small>
+            </div>
+            <div class="result-box">
+              <span class="result-label">Daily Protein</span>
+              <strong class="result-value" id="resProtein">148g</strong>
+              <small class="result-note">Recommended target</small>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section class="section section-alt" id="trainers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Expert Coaching</span>
+            <h2>Meet the Healthy Gym team</h2>
+          </div>
+          <p class="section-sub">Certified strength specialists, conditioning coaches, and mobility experts dedicated to helping you move better and stay injury-free.</p>
+        </div>
+
+        <div class="trainers-grid">
+          <article class="trainer-card">
+            <div class="trainer-avatar" aria-hidden="true">MK</div>
+            <div class="trainer-role">Head of Strength</div>
+            <h3>Maya Kapoor, CSCS</h3>
+            <p>Former collegiate track athlete specializing in barbell mechanics, progressive overload, and sustainable body recomposition.</p>
+            <div class="trainer-meta">
+              <span>10+ yrs coaching</span>
+              <a href="#join" class="text-link coach-book" data-coach="Maya Kapoor">Book intro session →</a>
+            </div>
+          </article>
+
+          <article class="trainer-card">
+            <div class="trainer-avatar" aria-hidden="true">DR</div>
+            <div class="trainer-role">Conditioning &amp; Turf Lead</div>
+            <h3>Devon Reyes, NASM-CPT</h3>
+            <p>Designs high-energy metabolic circuits and athletic endurance programs tailored for busy professionals and runners.</p>
+            <div class="trainer-meta">
+              <span>8 yrs coaching</span>
+              <a href="#join" class="text-link coach-book" data-coach="Devon Reyes">Book intro session →</a>
+            </div>
+          </article>
+
+          <article class="trainer-card">
+            <div class="trainer-avatar" aria-hidden="true">SL</div>
+            <div class="trainer-role">Mobility &amp; Recovery Specialist</div>
+            <h3>Sofia Lin, FRCms</h3>
+            <p>Bridges strength training with joint longevity, spinal mobility, and breath-led recovery protocols for pain-free lifting.</p>
+            <div class="trainer-meta">
+              <span>9 yrs coaching</span>
+              <a href="#join" class="text-link coach-book" data-coach="Sofia Lin">Book intro session →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="pricing-head">
+          <span class="section-tag">Transparent Memberships</span>
+          <h2>Simple plans, zero hidden fees</h2>
+          <p>Pause or cancel anytime with 14 days’ notice. Every plan starts with a free 7-day trial.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <button type="button" class="bill-btn active" data-billing="monthly">Monthly</button>
+            <button type="button" class="bill-btn" data-billing="annual">Annual <span class="save-pill">Save 20%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="plan-name">Open Gym</div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <strong class="amount" data-monthly="49" data-annual="39">49</strong>
+              <span class="period">/ month</span>
+            </div>
+            <p class="plan-desc">Full access to our 18,000 sq ft strength floor, cardio deck, and locker rooms.</p>
+            <ul class="plan-features">
+              <li>5:00 AM – 11:00 PM open floor access</li>
+              <li>Initial InBody 3D baseline scan</li>
+              <li>App workout tracker &amp; locker access</li>
+              <li>Free towel service</li>
+            </ul>
+            <a href="#join" class="btn btn-outline btn-full select-plan" data-plan="Open Gym">Choose Open Gym</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="popular-badge">Most Popular</div>
+            <div class="plan-name">All-Access Wellness</div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <strong class="amount" data-monthly="79" data-annual="63">79</strong>
+              <span class="period">/ month</span>
+            </div>
+            <p class="plan-desc">Unlimited classes, full gym floor, plus unlimited infrared sauna and cold plunge.</p>
+            <ul class="plan-features">
+              <li>Everything in Open Gym</li>
+              <li>Unlimited HIIT, Strength &amp; Yoga classes</li>
+              <li>Infrared Sauna &amp; Cold Plunge suite</li>
+              <li>2 guest passes every month</li>
+            </ul>
+            <a href="#join" class="btn btn-primary btn-full select-plan" data-plan="All-Access Wellness">Start Free Trial</a>
+          </article>
+
+          <article class="price-card">
+            <div class="plan-name">Performance Pro</div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <strong class="amount" data-monthly="149" data-annual="119">149</strong>
+              <span class="period">/ month</span>
+            </div>
+            <p class="plan-desc">Guided coaching accountability with monthly 1-on-1 sessions and custom macro check-ins.</p>
+            <ul class="plan-features">
+              <li>Everything in All-Access Wellness</li>
+              <li>2x 1-on-1 Personal Training sessions/mo</li>
+              <li>Monthly InBody scan &amp; macro updates</li>
+              <li>10% off protein &amp; smoothie bar</li>
+            </ul>
+            <a href="#join" class="btn btn-outline btn-full select-plan" data-plan="Performance Pro">Choose Performance Pro</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Questions Answered</span>
+            <h2>Everything before your first visit</h2>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>What happens during the 7-day free trial?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>You get full access to the open gym floor, up to 3 studio classes, the recovery suite, and a complimentary 20-minute orientation with a coach—no credit card charge until you decide to join.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Is Healthy Gym beginner-friendly?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>Yes! Over 40% of our members started as complete beginners. Every class offers scaled weights and movement options, and our coaches walk you through equipment setup at your pace.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Can I freeze or cancel my membership online?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>Absolutely. You can freeze your membership for travel or cancel anytime directly from your member portal with zero cancellation penalties.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Do you offer parking, showers, and lockers?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>Yes—validated 2-hour garage parking, bike racks, private rainfall showers, hair dryers, organic toiletries, and smart digital lockers are all included.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join / Free Pass Form Section -->
+    <section class="section" id="join">
+      <div class="container join-grid">
+        <div class="join-info">
+          <span class="section-tag">Start Today</span>
+          <h2>Claim your free 7-day Healthy Gym pass</h2>
+          <p>Drop your details and we will prepare your digital pass and optional intro coaching session. Walk-ins are always welcome.</p>
+
+          <div class="club-details">
+            <div class="detail-row">
+              <strong>Location</strong>
+              <span>420 Vitality Way, Suite 100 · Downtown Wellness District</span>
+            </div>
+            <div class="detail-row">
+              <strong>Hours</strong>
+              <span>Mon–Fri: 5:00 AM – 11:00 PM · Sat–Sun: 6:30 AM – 9:30 PM</span>
+            </div>
+            <div class="detail-row">
+              <strong>Contact</strong>
+              <span>hello@healthygym.club · (555) 234-8890</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="join-form" id="trialForm" novalidate>
+          <h3>Pass Registration</h3>
+          <div class="form-grid">
+            <label class="field">
+              <span>Full Name</span>
+              <input type="text" id="memberName" name="name" placeholder="Alex Morgan" required />
+            </label>
+            <label class="field">
+              <span>Email Address</span>
+              <input type="email" id="memberEmail" name="email" placeholder="alex@example.com" required />
+            </label>
+            <label class="field">
+              <span>Phone Number</span>
+              <input type="tel" id="memberPhone" name="phone" placeholder="(555) 123-4567" />
+            </label>
+            <label class="field">
+              <span>Preferred Plan / Interest</span>
+              <select id="memberPlan" name="plan">
+                <option value="All-Access Wellness">All-Access Wellness (7-Day Free Trial)</option>
+                <option value="Open Gym">Open Gym</option>
+                <option value="Performance Pro">Performance Pro + Coaching</option>
+                <option value="1-on-1 Intro Session">1-on-1 Intro Coaching Session</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>Primary Fitness Goal (Optional)</span>
+            <input type="text" id="memberGoal" name="goal" placeholder="e.g., Build strength, improve energy, mobility..." />
+          </label>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">Activate My Free 7-Day Pass</button>
+          <p class="form-note">Zero spam. No upfront payment required for your 7-day trial.</p>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-logo" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#131A16" stroke="#2A3A31" stroke-width="2"/>
+            <rect x="13" y="16" width="8" height="32" rx="3" fill="#F4F6F3"/>
+            <rect x="43" y="16" width="8" height="32" rx="3" fill="#F4F6F3"/>
+            <rect x="8.5" y="22" width="3.5" height="20" rx="1.75" fill="#C4F53A"/>
+            <rect x="52" y="22" width="3.5" height="20" rx="1.75" fill="#C4F53A"/>
+            <path d="M21 32 L26.5 32 L29.5 23.5 L34.5 40.5 L37.5 32 L43 32" fill="none" stroke="#C4F53A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-text"><strong>Healthy</strong><span>Gym</span></span>
+        </a>
+        <p>Train strong, recover smarter, and build lifelong vitality in a welcoming community.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#programs">Training Pillars</a>
+        <a href="#schedule">Class Schedule</a>
+        <a href="#calculator">Health Calculator</a>
+        <a href="#pricing">Memberships</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Club</h4>
+        <a href="#trainers">Our Coaches</a>
+        <a href="#faq">FAQ</a>
+        <a href="#join">Free 7-Day Pass</a>
+        <a href="assets/logo.svg" target="_blank" rel="noopener">Brand Logo (SVG)</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <span>420 Vitality Way, Suite 100</span>
+        <span>Open Daily from 5:00 AM</span>
+        <span>hello@healthygym.club</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> Healthy Gym. All rights reserved.</span>
+      <span>Built for Strength · Mobility · Longevity</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
